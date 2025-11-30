@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/albert_sans_medium</item>
+        <item>@font/albert_sans_thin</item>
+        <item>@font/bungee_spice</item>
+        <item>@font/climate_crisis</item>
+        <item>@font/gravitas_one</item>
+    </array>
+</resources>
